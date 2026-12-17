@@ -2,7 +2,7 @@ name: ci
 
 on:
   push:
-    branches: [main]
+    branches: [main, es3c35p-test]
   pull_request:
 
 permissions:
